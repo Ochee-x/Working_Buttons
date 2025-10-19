@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Working Buttons</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <h1>Working Buttons</h1>
+
+  <div>
+    <button onclick="show('greeter')"
+    style="font-size: 1.5rem; width: 200px; height: 150px;">
+    Greeter</button>
+    <button onclick="show('counter')"
+     style="font-size: 1.5rem;width: 200px; height: 150px;">
+     Counter</button>
+    <button onclick="show('bmi')"  
+    style="font-size: 1.5rem; width: 200px; height: 150px;">
+        BMI Calculator</button>
+    <button onclick="show('todo')"  
+    style="font-size: 1.5rem; width: 200px; height: 150px;">
+        Tiny Todo</button>
+  </div>
+
+  <!-- GREETER CODW -->
+  <div id="greeter" class="card">
+    <h2>Greeter</h2>
+    <p>Who do you want to greet?</p>
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="greet()">Greet</button>
+    <p id="greetMsg"></p>
+  </div>
+
+  <!-- COUNTER CODE -->
+  <div id="counter" class="card">
+    <h2>Counter</h2>
+    <p>Let's see what the largest number you know is.</p>
+    <button onclick="minus()">-</button>
+    <span id="num">0</span>
+    <button onclick="plus()">+</button>
+    <button onclick="reset()">Reset</button>
+  </div>
+
+  <!-- BMI CODE-->
+  <div id="bmi" class="card">
+    <h2>BMI Calculator</h2>
+    <p>Are you physically fit?</p>
+    <input type="number" id="w" placeholder="Weight (kg)">
+    <input type="number" id="h" placeholder="Height (cm)">
+    <button onclick="bmi()">Compute BMI</button>
+    <p id="bmiResult"></p>
+  </div>
+
+  <!--TINY TODO CODE-->
+  <div id="todo" class="card">
+    <h2>Tiny Todo</h2>
+    <p>Add your lists here!</p>
+    <input type="text" id="todoInput" placeholder="Add item">
+    <button onclick="addTodo()">Add</button>
+    <ul id="todoList"></ul>
+  </div>
+
+ 
+  <script src="script.js"></script>
+
+  <!-- GREETER AND BMI CALC. LANG PO ANG NAGANA-->
+
+</body>
+</html>
